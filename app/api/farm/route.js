@@ -1,11 +1,11 @@
 import { NextResponse } from "next/server";
 
 const base = {
-  farm: "Green Valley Farm",
+  farm: "Channapatna Farm",
   crop: "Tomato",
-  location: "Bengaluru, Karnataka",
+  location: "Channapatna, Karnataka",
   moisture: 27,
-  temperature: 31,
+  temperature: 28,
   humidity: 63,
   rainProbability: 18,
   tankLevel: 74,
